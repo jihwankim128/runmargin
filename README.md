@@ -106,6 +106,12 @@ A $19 plan with a 70% target has a $5.70 cost budget. After $2.40 of paid usage 
 - Rates in `engine.ts` are a snapshot from 19 December 2026 UTC. Check [OpenAI](https://developers.openai.com/api/docs/pricing), [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) and [Google](https://aistudio.google.com/docs/pricing) before quoting a plan. Standard text rates omit caching, batch discounts, volume tiers, regional differences and media generation. Actual token counts, retries and quality vary across models.
 - Each link contains the scenario in readable form. Anyone with the link can recover those values. Built-in models use the web calculator's rate table when opened. Use custom rates to preserve a specific quote and avoid sharing confidential costs.
 
+## Sponsor the calculator
+
+We offer [one sponsored placement for $49 USD for 30 days](https://runmargin.minihippo9.chatgpt.site/?src=github#sponsor). A developer tool gets a labeled link between the subscription calculator and the model comparison. Sponsorship leaves all calculations and rankings unchanged.
+
+RunMargin has no verified audience size yet. There is no guaranteed reach. The form requests availability, and we confirm dates and copy by email before payment.
+
 ## Run the checks
 
 ```sh

@@ -36,4 +36,4 @@ For another plan, save the following numbers as `cohort.json` and run `node --ex
 
 The output shows expected buyers, the whole number of buyers needed to reach the target, and the maximum cost per trial if the conversion rate stays fixed. A null threshold means it is undefined or infeasible under those inputs. A fixed payment fee applies to each sale.
 
-For a second set of eyes, RunMargin offers an optional [written comparison of three scenarios for one product](https://runmargin.minihippo9.chatgpt.site/?src=trial#review) for $249. Keep your private business figures out of public issues.
+For a second set of eyes, RunMargin offers an optional [written comparison of three scenarios for one product](https://runmargin.minihippo9.chatgpt.site/?src=github&offer=trial#review) for $249. Keep your private business figures out of public issues.
