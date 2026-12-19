@@ -8,6 +8,12 @@ How many free runs can a $19 subscription support? With eight active free accoun
 
 [![RunMargin showing a 74.3% margin on a $19 example plan](runmargin.jpg)](https://runmargin.minihippo9.chatgpt.site/?src=github)
 
+## What would you change in a $29 plan?
+
+A subscriber funds 30 free accounts. At two cents per task, five free tasks each leave a 71.55% contribution margin. Reducing the free limit to three gets the same plan above 75%. What if five tasks are essential to onboarding?
+
+[Compare four scenarios and suggest a pricing question](https://github.com/jihwankim128/runmargin/issues/1). Anyone can read the examples. Comments are public, so use fictional numbers and leave out personal or customer information.
+
 ## Is a profitable plan losing money on heavy users?
 
 [Compare customer groups in the browser](https://runmargin.minihippo9.chatgpt.site/segments?src=github) · [Download the offline calculator](https://github.com/jihwankim128/runmargin/releases/download/v1.1.0/plan-margin.html) · [Inspect the single HTML file](plan-margin.html)
