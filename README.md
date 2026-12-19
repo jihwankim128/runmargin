@@ -32,6 +32,10 @@ python3 skills/runmargin-pricing/scripts/price.py < plan.json
 
 Need help reviewing the trade-off? RunMargin offers an optional [one-time written review of three scenarios for $249](https://runmargin.minihippo9.chatgpt.site/?src=github#review). The skill works independently. Feedback about the calculations is welcome in [Issues](https://github.com/jihwankim128/runmargin/issues). Use fictional figures in public reports.
 
+## Can trials pay for themselves in month one?
+
+[Read the $9.99 subscription example](trial-example.md) or [test your own figures](https://runmargin.minihippo9.chatgpt.site/trial?src=github). See how many first payments you need to cover everyone who tried the product, including people who never paid.
+
 ## Charging per resolved ticket?
 
 [Check the support pricing calculator](https://runmargin.minihippo9.chatgpt.site/support?src=github) or [reproduce the cost-per-resolution example offline](support-example.md). See how a $0.035 AI attempt can turn into a $0.225 billable resolution after escalations and overhead.
@@ -86,6 +90,7 @@ A $19 plan with a 70% target has a $5.70 cost budget. After $2.40 of paid usage 
 ```sh
 node --experimental-strip-types tests.mjs
 node --experimental-strip-types support.test.mjs
+node --experimental-strip-types --test trial.test.mjs
 node --experimental-strip-types skill.test.mjs
 ```
 
