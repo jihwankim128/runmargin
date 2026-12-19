@@ -1,0 +1,4 @@
+interface:
+  display_name: "RunMargin Pricing"
+  short_description: "Model AI task costs, subscription limits and margin"
+  default_prompt: "Use $runmargin-pricing to check how many free AI tasks I can offer without missing my target margin."

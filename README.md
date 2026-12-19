@@ -8,6 +8,30 @@ How many free runs can a $19 subscription support? With eight active free accoun
 
 [![RunMargin showing a 74.3% margin on a $19 example plan](runmargin.jpg)](https://runmargin.minihippo9.chatgpt.site/?src=github)
 
+## Use this with a coding agent
+
+[RunMargin Pricing](skills/runmargin-pricing/SKILL.md) is a self-contained Agent Skill for subscription and per-resolution pricing. It uses Python 3's standard library. The calculation helper reads aggregate JSON on stdin and makes no network requests. Your agent's own data settings still apply.
+
+To try it, inspect [the small Python helper](skills/runmargin-pricing/scripts/price.py) and install the skill in a compatible client. Pick the clients and scope you intend to use.
+
+```sh
+npx skills add jihwankim128/runmargin --skill runmargin-pricing
+```
+
+Try this scenario with example rates. Replace them with your actual costs before using a result.
+
+> Use runmargin-pricing to check a $29 plan at 75% contribution margin. Every paid account uses 200 tasks per month. It supports 15 free users doing 20 tasks each. Both tiers use 5,000 input and 1,000 output tokens per call. Paid calls cost $2/$10 per million tokens with 1.2 calls per task plus one $0.002 search per task. Free calls cost $0.10/$0.50 per million tokens with one call and no search. Other costs are $1.80 per paid account. How many free tasks can I include?
+
+The example misses the target by **$0.05 per paid account**. The paid task costs $0.026, including a single search. A free task costs $0.001. With costs of $7.30 per account, the margin is 74.83%. Offer up to 16 free tasks or test a price of $29.20 at the original quota. These assume full utilization and constant costs.
+
+You can also run the calculation directly using any of the three example JSON objects in [SKILL.md](skills/runmargin-pricing/SKILL.md). Save one as `plan.json` first.
+
+```sh
+python3 skills/runmargin-pricing/scripts/price.py < plan.json
+```
+
+Need help reviewing the trade-off? RunMargin offers an optional [one-time written review of three scenarios for $249](https://runmargin.minihippo9.chatgpt.site/?src=github#review). The skill works independently. Feedback about the calculations is welcome in [Issues](https://github.com/jihwankim128/runmargin/issues). Use fictional figures in public reports.
+
 ## Charging per resolved ticket?
 
 [Check the support pricing calculator](https://runmargin.minihippo9.chatgpt.site/support?src=github) or [reproduce the cost-per-resolution example offline](support-example.md). See how a $0.035 AI attempt can turn into a $0.225 billable resolution after escalations and overhead.
@@ -61,6 +85,8 @@ A $19 plan with a 70% target has a $5.70 cost budget. After $2.40 of paid usage 
 
 ```sh
 node --experimental-strip-types tests.mjs
+node --experimental-strip-types support.test.mjs
+node --experimental-strip-types skill.test.mjs
 ```
 
-Tests cover quota boundaries, price rounding, validation and link decoding.
+Tests cover quota boundaries, price rounding, validation, link decoding and parity between the skill and both calculators. The skill tests also require Python 3.
