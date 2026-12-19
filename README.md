@@ -4,6 +4,10 @@ How many free runs can a $19 subscription support? With eight active free accoun
 
 [Open the default scenario in RunMargin](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,8,10,1.2,0,4000,800,1,0,2,10) or run the same calculation locally. The CLI requires Node.js 22.14 or newer. It runs offline without packages, keys or an account.
 
+[Read the three-scenario walkthrough](free-tier-case-study.md) · [Test the six-run limit](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,20,6,1.2,0,4000,800,1,0,2,10)
+
+[![RunMargin showing a 74.3% margin on a $19 example plan](runmargin.jpg)](https://runmargin.minihippo9.chatgpt.site/?src=github)
+
 ## Try a monthly plan
 
 Run these commands from the directory containing `engine.ts` and `cli.mjs`.
