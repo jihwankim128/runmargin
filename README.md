@@ -8,7 +8,28 @@ How many free runs can a $19 subscription support? With eight active free accoun
 
 [![RunMargin showing a 74.3% margin on a $19 example plan](runmargin.jpg)](https://runmargin.minihippo9.chatgpt.site/?src=github)
 
+## Is a profitable plan losing money on heavy users?
+
+[Compare customer groups in the browser](https://runmargin.minihippo9.chatgpt.site/segments?src=github) · [Download the offline calculator](https://github.com/jihwankim128/runmargin/releases/download/v1.1.0/plan-margin.html) · [Inspect the single HTML file](plan-margin.html)
+
+Take a $19 plan with 100 paid accounts. In this example the combined margin is **72.1%**, above a 70% target. Ten heavy users still lose $70 a month.
+
+| Monthly totals | Regular | Heavy |
+|---|---:|---:|
+| Accounts | 90 | 10 |
+| Subscription revenue | $1,710 | $190 |
+| AI costs including retries | $180 | $250 |
+| Other service costs | $90 | $10 |
+| Completed outputs | 9,000 | 5,000 |
+| Contribution | +$1,440 | −$70 |
+
+Heavy users average 500 outputs at $0.05 each. One $19 subscription has $5.70 available for costs at a 70% target. After $1 in fixed costs, $4.70 covers **94 outputs**. To keep 500 at the same cost, a separate tier needs at least **$86.67**. Test whether a limit affects renewals or whether a cheaper workflow can keep quality high. The figures are hypothetical.
+
+The downloadable file reads no usage logs and makes no background requests. Open it in a browser and enter aggregate figures for the same month. The method assumes constant cost per successful output and fixed other costs per group.
+
 ## Use this with a coding agent
+
+[Download the pricing skill ZIP](https://github.com/jihwankim128/runmargin/releases/download/v1.0.0/runmargin-pricing.zip)
 
 [RunMargin Pricing](skills/runmargin-pricing/SKILL.md) is a self-contained Agent Skill for subscription and per-resolution pricing. It uses Python 3's standard library. The calculation helper reads aggregate JSON on stdin and makes no network requests. Your agent's own data settings still apply.
 
@@ -91,6 +112,7 @@ A $19 plan with a 70% target has a $5.70 cost budget. After $2.40 of paid usage 
 node --experimental-strip-types tests.mjs
 node --experimental-strip-types support.test.mjs
 node --experimental-strip-types --test trial.test.mjs
+node --test segments.test.mjs
 node --experimental-strip-types skill.test.mjs
 ```
 
