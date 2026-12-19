@@ -8,6 +8,10 @@ How many free runs can a $19 subscription support? With eight active free accoun
 
 [![RunMargin showing a 74.3% margin on a $19 example plan](runmargin.jpg)](https://runmargin.minihippo9.chatgpt.site/?src=github)
 
+## Charging per resolved ticket?
+
+[Check the support pricing calculator](https://runmargin.minihippo9.chatgpt.site/support?src=github) or [reproduce the cost-per-resolution example offline](support-example.md). See how a $0.035 AI attempt can turn into a $0.225 billable resolution after escalations and overhead.
+
 ## Try a monthly plan
 
 Run these commands from the directory containing `engine.ts` and `cli.mjs`.
