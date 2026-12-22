@@ -6,6 +6,8 @@ How many free runs can a $19 subscription support? With eight active free accoun
 
 [Read the three-scenario walkthrough](free-tier-case-study.md) · [Test the six-run limit](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,20,6,1.2,0,4000,800,1,0,2,10)
 
+**Giving new users a fourth free credit?** In a 1,000-signup example, the extra credit needs 15 more buyers to pay for itself if everyone uses it. If only one in five uses it, three more buyers suffice. [Try both cases in the free budgeting spreadsheet](free-credit-budget.md).
+
 [![RunMargin showing a 74.3% margin on a $19 example plan](runmargin.jpg)](https://runmargin.minihippo9.chatgpt.site/?src=github)
 
 ## What would you change in a $29 plan?
