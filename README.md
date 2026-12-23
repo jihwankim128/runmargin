@@ -12,6 +12,12 @@ How many free runs can a $19 subscription support at a 70% contribution margin? 
 
 [![RunMargin showing a 74.3% margin on a $19 example plan](runmargin.jpg)](https://runmargin.minihippo9.chatgpt.site/?src=github)
 
+## Can you afford a fifth weekly refill?
+
+Give 200 free users one run every Monday. With ten $9 subscribers and a cost of $0.016 per run, the margin drops from **62.44%** in a four-Monday month to **58.89%** in a five-Monday month.
+
+[Check the assumptions and see what happens before the first sale](weekly-credits.md) or [enter your cost per task and compare refill dates](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,9,60,100,20,1,0.5,9,0,0,1,0.016,0,0).
+
 ## What would you change in a $29 plan?
 
 A subscriber funds 30 free accounts. At two cents per task, five free tasks each leave a 71.55% contribution margin. Reducing the free limit to three gets the same plan above 75%. What if five tasks are essential to onboarding?
