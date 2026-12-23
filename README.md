@@ -71,6 +71,8 @@ Need a second look before changing a plan? In a [one-time $249 review](https://r
 
 ## Can trials pay for themselves in month one?
 
+[Can 20 credits finish a five-shot scene?](scene-budget.md) Try a storyboard trial with and without redraws. The offline example separates credit limits from the cost of usable frames.
+
 [Read the $9.99 subscription example](trial-example.md) or [test your own figures](https://runmargin.minihippo9.chatgpt.site/trial?src=github). See how many first payments you need to cover everyone who tried the product, including people who never paid.
 
 ## Charging per resolved ticket?
@@ -134,6 +136,7 @@ We offer [one sponsored placement for $49 USD for 30 days](https://runmargin.min
 node --experimental-strip-types tests.mjs
 node --experimental-strip-types support.test.mjs
 node --experimental-strip-types --test trial.test.mjs
+node --test scene-budget.test.mjs
 node --test segments.test.mjs
 node --experimental-strip-types skill.test.mjs
 ```
