@@ -8,7 +8,7 @@ How many free runs can a $19 subscription support at a 70% contribution margin? 
 
 [Compare four, five and six runs for new accounts](free-tier-case-study.md) · [Test six runs for all twenty](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,20,6,1.2,0,4000,800,1,0,2,10)
 
-**Giving new users a fourth free credit?** In a 1,000-signup example, the extra credit needs 15 more buyers to pay for itself if everyone uses it. If only one in five uses it, three more buyers suffice. [Try both cases in the free budgeting spreadsheet](free-credit-budget.md).
+**Giving new users a fourth free credit?** In a 1,000-signup example, the extra credit needs 15 more buyers to pay for itself if everyone uses it. If only one in five uses it, three more buyers suffice. [Compare the offers in your browser](https://runmargin.minihippo9.chatgpt.site/trial?src=sample&example=fourth) or [get the free spreadsheet](free-credit-budget.md).
 
 [![RunMargin showing a 74.3% margin on a $19 example plan](runmargin.jpg)](https://runmargin.minihippo9.chatgpt.site/?src=github)
 
