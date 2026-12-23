@@ -126,7 +126,7 @@ A $19 plan with a 70% target has a $5.70 cost budget. After $2.40 of paid usage 
 
 We offer [one sponsored placement for $49 USD for 30 days](https://runmargin.minihippo9.chatgpt.site/?src=github#sponsor). A developer tool gets a labeled link between the subscription calculator and the model comparison. Sponsorship leaves all calculations and rankings unchanged.
 
-RunMargin has no verified audience size yet. There is no guaranteed reach. The form requests availability, and we confirm dates and copy by email before payment.
+[See the placement and terms in a one-page PDF](sponsor.pdf). RunMargin has no verified audience size yet. There is no guaranteed reach. The form requests availability, and we confirm dates and copy by email before payment.
 
 ## Run the checks
 
