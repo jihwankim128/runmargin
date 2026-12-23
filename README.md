@@ -43,6 +43,16 @@ Heavy users average 500 outputs at $0.05 each. One $19 subscription has $5.70 av
 
 The downloadable file reads no usage logs and makes no background requests. Open it in a browser and enter aggregate figures for the same month. The method assumes constant cost per successful output and fixed other costs per group.
 
+## Do 320 observations mean 320 finished tasks?
+
+A single completed job can involve several model calls. In this [Langfuse Metrics API v2 example](langfuse-limit.md), using the count of observations would suggest 30 free tasks per month. Dividing the same spend by 230 delivered results gives a limit of 16. Run the synthetic example offline with Node.js 22.14 or later.
+
+```sh
+node --experimental-strip-types langfuse-limit.mjs --demo
+```
+
+[Try the $0.016 cost per delivered task in the browser](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,8,16,1.2,9,0,0,1,0.016,0,0). The link contains only the example numbers.
+
 ## Use this with a coding agent
 
 [Download the pricing skill ZIP](https://github.com/jihwankim128/runmargin/releases/download/v1.0.0/runmargin-pricing.zip)
@@ -136,6 +146,8 @@ We offer [one sponsored placement for $49 USD for 30 days](https://runmargin.min
 node --experimental-strip-types tests.mjs
 node --experimental-strip-types support.test.mjs
 node --experimental-strip-types --test trial.test.mjs
+node --experimental-strip-types --test langfuse-limit.test.mjs
+node --experimental-strip-types --test free-credit-budget.test.mjs
 node --test scene-budget.test.mjs
 node --test segments.test.mjs
 node --experimental-strip-types skill.test.mjs
