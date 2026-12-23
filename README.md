@@ -1,10 +1,12 @@
 # RunMargin · free-tier calculator for AI apps
 
-How many free runs can a $19 subscription support? With eight active free accounts per subscriber, the example below allows **16 runs per free account each month** at a 70% contribution margin. With twenty free accounts, the limit drops to **6**.
+How many free runs can a $19 subscription support at a 70% contribution margin? With eight free accounts per subscriber, the monthly limit is **16 runs each**. With twenty on the same terms, it drops to **6 each**.
+
+**Already promised ten runs to the first eight accounts?** Keep that promise and offer **four runs each** to the next twelve. At full usage, that leaves a 70.27% margin. Six runs for each newcomer would require a monthly price of at least $20.11.
 
 [Open the default scenario in RunMargin](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,8,10,1.2,0,4000,800,1,0,2,10) or run the same calculation locally. The CLI requires Node.js 22.14 or newer. It runs offline without packages, keys or an account.
 
-[Read the three-scenario walkthrough](free-tier-case-study.md) · [Test the six-run limit](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,20,6,1.2,0,4000,800,1,0,2,10)
+[Compare four, five and six runs for new accounts](free-tier-case-study.md) · [Test six runs for all twenty](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,20,6,1.2,0,4000,800,1,0,2,10)
 
 **Giving new users a fourth free credit?** In a 1,000-signup example, the extra credit needs 15 more buyers to pay for itself if everyone uses it. If only one in five uses it, three more buyers suffice. [Try both cases in the free budgeting spreadsheet](free-credit-budget.md).
 
@@ -59,7 +61,7 @@ You can also run the calculation directly using any of the three example JSON ob
 python3 skills/runmargin-pricing/scripts/price.py < plan.json
 ```
 
-Need help reviewing the trade-off? RunMargin offers an optional [one-time written review of three scenarios for $249](https://runmargin.minihippo9.chatgpt.site/?src=github#review). The skill works independently. Feedback about the calculations is welcome in [Issues](https://github.com/jihwankim128/runmargin/issues). Use fictional figures in public reports.
+Need a second look before changing a plan? In a [one-time $249 review](https://runmargin.minihippo9.chatgpt.site/?src=github#review), we check billed costs against aggregate usage and account for limits you’ve already promised. You get a one-page comparison of three scenarios for one plan with a recommended price and usage limits. The skill works independently. Feedback about the calculations is welcome in [Issues](https://github.com/jihwankim128/runmargin/issues). Use fictional figures in public reports.
 
 ## Can trials pay for themselves in month one?
 
