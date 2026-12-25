@@ -1,10 +1,14 @@
 # RunMargin · free-tier calculator for AI apps
 
-How many free runs can a $19 subscription support at a 70% contribution margin? With eight free accounts per subscriber, the monthly limit is **16 runs each**. With twenty on the same terms, it drops to **6 each**.
+Can you offer 10 free runs a month and keep a 70% contribution margin on a $19 plan?
 
-**Already promised ten runs to the first eight accounts?** Keep that promise and offer **four runs each** to the next twelve. At full usage, that leaves a 70.27% margin. Six runs for each newcomer would require a monthly price of at least $20.11.
+[Open the $19 plan](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,8,10,1.2,0,4000,800,1,0,2,10) and select **Try 14 free users**. Look at **Max free runs**. You can now afford **9 runs per free user** each month.
 
-[Open the default scenario in RunMargin](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,8,10,1.2,0,4000,800,1,0,2,10) or run the same calculation locally. The CLI requires Node.js 22.14 or newer. It runs offline without packages, keys or an account.
+Why 14? If everyone uses all 10 runs, 13 free users per subscriber leave a **70.1%** margin. The 14th brings it down to **69.3%**.
+
+## What if you already promised 10 runs?
+
+Keep 10 runs for the first eight accounts and offer **four runs each** to the next twelve. At full usage, that leaves a 70.27% margin. Six runs for each newcomer would require a monthly price of at least $20.11.
 
 [Compare four, five and six runs for new accounts](free-tier-case-study.md) · [Test six runs for all twenty](https://runmargin.minihippo9.chatgpt.site/?src=github#v1,19,70,150,20,6,1.2,0,4000,800,1,0,2,10)
 
@@ -91,7 +95,7 @@ Need a second look before changing a plan? In a [one-time $249 review](https://r
 
 ## Try a monthly plan
 
-Run these commands from the directory containing `engine.ts` and `cli.mjs`.
+The CLI requires Node.js 22.14 or newer. It runs offline without packages, keys or an account. Run these commands from the directory containing `engine.ts` and `cli.mjs`.
 
 ```sh
 node --experimental-strip-types cli.mjs quote
